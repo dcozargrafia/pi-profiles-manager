@@ -4,3 +4,10 @@ node_modules/
 # Local Pi runtime state
 .atl/
 .codegraph/
+
+# Gentle Graph: index and profile are regenerable; guide.json is shared on purpose.
+.gentle-graph/index.json
+.gentle-graph/profile.json
+.gentle-graph/*.sqlite*
+.gentle-graph/*.lock
+.gentle-graph/*.lock.reap
